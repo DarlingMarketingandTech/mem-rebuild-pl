@@ -1,0 +1,50 @@
+@charset "utf-8";
+
+@page { size: letter; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #e9ece8; color: #182927; font-family: Arial, 'Segoe UI', sans-serif; }
+a { color: #214b3e; }
+.pdf-page { width: 8.5in; height: 11in; padding: .56in .62in .45in; margin: 0 auto .3in; position: relative; overflow: hidden; background: #fff; box-shadow: 0 8px 30px #12251f25; page-break-after: always; }
+.pdf-page:last-child { page-break-after: auto; }
+.overline { margin: 0 0 .08in; color: #ab4e3a; font-size: 8pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.pdf-header { padding-bottom: .21in; border-bottom: 1.5px solid #182927; }
+.pdf-header h1 { margin: 0; font: 34pt/1.05 Georgia, 'Times New Roman', serif; letter-spacing: -.04em; }
+.job-title { margin: .08in 0 .13in; color: #214b3e; font-size: 11.5pt; }
+.contact { display: flex; flex-wrap: wrap; gap: .09in .2in; color: #3e514a; font-size: 8.5pt; }
+.contact a { text-decoration: none; }
+.lead { display: grid; grid-template-columns: 1.12in 1fr; gap: .17in; margin-top: .22in; }
+.lead h2, .section-label h2, .overview-bottom h2 { margin: 0; color: #ab4e3a; font-size: 8.2pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.lead p { margin: 0; font-size: 9pt; line-height: 1.52; }
+.career-index { display: grid; grid-template-columns: 1.12in 1fr; gap: .17in; margin-top: .23in; padding-top: .17in; border-top: 1px solid #ced7ce; }
+.section-label p { margin: .12in 0 0; color: #53645d; font-size: 7.6pt; line-height: 1.35; }
+.index-roles { border-top: 1px solid #ced7ce; }
+.index-roles a { display: grid; grid-template-columns: 1fr auto; position: relative; gap: .03in .08in; padding: .085in .22in .085in 0; text-decoration: none; border-bottom: 1px solid #ced7ce; }
+.index-roles strong { font: 12pt Georgia, 'Times New Roman', serif; color: #182927; }
+.index-roles span { grid-column: 1; color: #4e5f58; font-size: 8pt; }
+.index-roles i { position: absolute; right: .03in; top: .13in; color: #ab4e3a; font-size: 11pt; font-style: normal; }
+.overview-bottom { display: grid; grid-template-columns: 1fr 1fr; gap: .25in; margin-top: .24in; padding-top: .17in; border-top: 1px solid #ced7ce; }
+.overview-bottom p { margin: .08in 0 0; font-size: 8pt; line-height: 1.45; }
+.overview-bottom strong { font-weight: 700; }
+.pdf-footer { position: absolute; left: .62in; right: .62in; bottom: .34in; display: flex; justify-content: space-between; gap: .2in; padding-top: .08in; border-top: 1px solid #ced7ce; color: #5d6d65; font-size: 7.4pt; }
+.pdf-footer span:last-child { white-space: nowrap; }
+.page-header { display: flex; justify-content: space-between; align-items: baseline; gap: .2in; padding-bottom: .12in; border-bottom: 1px solid #ced7ce; color: #56665e; font-size: 8pt; }
+.page-header a { text-decoration: none; font-weight: 700; }
+.detail-role { margin-top: .24in; }
+.detail-role + .detail-role { margin-top: .28in; padding-top: .19in; border-top: 1px solid #ced7ce; }
+.detail-heading { display: flex; justify-content: space-between; align-items: baseline; gap: .15in; }
+.detail-heading h2 { margin: 0; font: 20pt/1.12 Georgia, 'Times New Roman', serif; letter-spacing: -.025em; }
+.detail-heading p:not(.overline) { margin: .05in 0 0; color: #52635b; font-size: 8.6pt; }
+.detail-heading time { flex-shrink: 0; color: #52635b; font-size: 8pt; }
+.role-abstract { margin: .13in 0 .09in; color: #24473d; font-size: 9.2pt; line-height: 1.42; }
+.detail-role ul { margin: .06in 0 0; padding-left: .19in; font-size: 8.8pt; line-height: 1.42; }
+.detail-role li + li { margin-top: .075in; }
+.detail-role li::marker { color: #ab4e3a; }
+.closing { margin-top: .33in; padding: .22in .25in; background: #e9efea; }
+.closing h2 { margin: 0 0 .08in; font: 17pt Georgia, 'Times New Roman', serif; }
+.closing p { margin: 0 0 .1in; max-width: 5.9in; font-size: 9pt; line-height: 1.48; }
+.closing a { font-size: 8.5pt; font-weight: 700; text-decoration: none; border-bottom: 1px solid currentColor; }
+
+@media print {
+  html, body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .pdf-page { margin: 0; box-shadow: none; }
+}
