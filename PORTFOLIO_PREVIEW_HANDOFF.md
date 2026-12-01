@@ -4,7 +4,7 @@
 
 This branch adds a separate static preview at `public/portfolio-preview/`. It does not replace the current portfolio routes or change a deployed site.
 
-The draft has a short landing page, a readable web resume, and a one-page PDF generated from that resume page. It uses marketing and practical systems language from the Darling MarTech v4 North Star as a content reference without copying its site layout or unpublished client examples.
+The draft has a short landing page, a web resume with expandable job details, a one-page PDF for forwarding, and a four-page detailed PDF. The detailed PDF has clickable links from its overview to each role and back to the overview. PDF navigation works in readers that support internal links; its details do not expand in place. The draft uses marketing and practical systems language from the Darling MarTech v4 North Star as a content reference without copying its site layout or unpublished client examples.
 
 ## Sources and factual choices
 
@@ -29,7 +29,7 @@ From the repository root in PowerShell:
 python -m http.server 4160 --bind 127.0.0.1 --directory public
 ```
 
-Open `http://127.0.0.1:4160/portfolio-preview/`. The PDF is at `public/portfolio-preview/jacob-darling-resume.pdf`.
+Open `http://127.0.0.1:4160/portfolio-preview/`. The short PDF is at `public/portfolio-preview/jacob-darling-resume-brief.pdf`; the detailed PDF is at `public/portfolio-preview/jacob-darling-resume.pdf`.
 
 ## Rollback
 

@@ -73,7 +73,8 @@ h2, h3, p { overflow-wrap: break-word; }
 /* The resume uses the same visual language with a simpler, printable layout. */
 .resume-page { background: var(--paper); }
 .resume-sheet { max-width: 860px; padding-block: 2rem 6rem; }
-.resume-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 3.5rem; }
+.resume-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 3.5rem; }
+.resume-downloads { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 1rem 1.5rem; }
 .back-link { font-size: .88rem; text-decoration: none; font-weight: 700; }
 .small-button { padding: .75rem 1rem; gap: 1rem; font-size: .84rem; }
 .resume-identity { padding-bottom: 2rem; border-bottom: 2px solid var(--ink); }
@@ -90,6 +91,18 @@ h2, h3, p { overflow-wrap: break-word; }
 .role-heading h3 { margin: 0; font: 400 1.24rem var(--serif); }
 .role-heading p { margin: .18rem 0 0; color: var(--muted); font-size: .85rem; }
 .role-heading span { white-space: nowrap; color: var(--muted); font-size: .8rem; }
+.role-teaser { margin: .55rem 0 0; color: var(--muted); font-size: .88rem; line-height: 1.55; }
+.role-disclosure { margin-top: .65rem; }
+.role-disclosure summary { width: fit-content; list-style: none; cursor: pointer; color: var(--green); border-bottom: 1px solid currentColor; padding-bottom: .16rem; font-size: .84rem; font-weight: 700; }
+.role-disclosure summary::-webkit-details-marker { display: none; }
+.role-disclosure summary::after { content: ' +'; display: inline-block; margin-left: .3rem; font-size: 1rem; line-height: 0; }
+.role-disclosure[open] summary::after { content: ' −'; }
+.role-disclosure summary:hover { color: var(--accent); }
+.role-disclosure summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.role-detail { margin-top: .9rem; padding: 1rem 1.2rem; border-left: 2px solid var(--line); background: var(--white); }
+.role-detail p { margin: 0; font-size: .86rem; line-height: 1.58; }
+.role-detail p + p { margin-top: .7rem; }
+.role-detail strong { color: var(--ink); }
 .resume-role ul { margin: .6rem 0 0; padding-left: 1rem; font-size: .87rem; line-height: 1.5; }
 .resume-role li + li { margin-top: .25rem; }
 .resume-projects { grid-column: 2; }
@@ -149,6 +162,8 @@ h2, h3, p { overflow-wrap: break-word; }
   .role-heading h3 { font: 11pt Georgia, serif; }
   .role-heading p, .role-heading span { color: #333; font-size: 8pt; }
   .resume-role ul { margin-top: .05in; font-size: 8.25pt; line-height: 1.32; }
+  .role-teaser { font-size: 8.3pt; }
+  .role-disclosure { display: none; }
   .resume-role li + li { margin-top: .02in; }
   .resume-projects p, .resume-bottom p { font-size: 8.2pt; line-height: 1.35; }
   .resume-projects p { margin-bottom: .05in; }
